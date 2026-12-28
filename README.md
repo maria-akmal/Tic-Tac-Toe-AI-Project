@@ -77,6 +77,22 @@ The game evaluates terminal states using the following scores:
 6. Use **New Game** to start another round.
 7. Use **Reset Score** to clear the scoreboard.
 
+
+## 📸 Screenshots
+
+### Initial Game Board
+![Initial Board](Initial-Board.png)
+
+### Computer Wins
+![Computer Wins](Computer-Wins.png)
+
+### Computer Stars
+![Computer Stars](Computer-Stars.png)
+
+### Draw
+![Draw](Draw.png)
+
+
 ## 🚀 Future Improvements
 
 - Implement **Alpha-Beta Pruning** to reduce the number of game states evaluated and improve Minimax search efficiency.
