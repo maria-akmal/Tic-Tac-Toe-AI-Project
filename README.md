@@ -81,16 +81,16 @@ The game evaluates terminal states using the following scores:
 ## 📸 Screenshots
 
 ### Initial Game Board
-![Initial Board](Initial-Board.png)
+![Initial Board](Initial-Board.JPG)
 
 ### Computer Wins
-![Computer Wins](Computer-Wins.png)
+![Computer Wins](Computer-Wins.JPG)
 
 ### Computer Stars
-![Computer Stars](Computer-Stars.png)
+![Computer Stars](Computer-Stars.JPG)
 
 ### Draw
-![Draw](draw.png)
+![Draw](Draw.JPG)
 
 
 ## 🚀 Future Improvements
