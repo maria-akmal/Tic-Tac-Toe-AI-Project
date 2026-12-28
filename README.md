@@ -90,7 +90,7 @@ The game evaluates terminal states using the following scores:
 ![Computer Stars](Computer-Stars.png)
 
 ### Draw
-![Draw](Draw.png)
+![Draw](draw.png)
 
 
 ## 🚀 Future Improvements
